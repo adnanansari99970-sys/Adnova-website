@@ -200,7 +200,77 @@
 
 </footer>
 
-<script src="script.js"></script>
+<script src="script.js">// ==========================
+// ADNOVA SCRIPT
+// ==========================
+
+// Welcome Message
+window.onload = function () {
+    console.log("Welcome to Adnova");
+};
+
+// Search Button
+const searchBtn = document.querySelector(".search-box button");
+
+if (searchBtn) {
+    searchBtn.addEventListener("click", function () {
+
+        let text = document.querySelector(".search-box input").value;
+
+        if (text == "") {
+            alert("Please enter a product name.");
+        } else {
+            alert("Searching for: " + text);
+        }
+
+    });
+}
+
+// Add To Cart Buttons
+const cartButtons = document.querySelectorAll(".product-card button:first-of-type");
+
+cartButtons.forEach(function(btn){
+
+    btn.addEventListener("click",function(){
+
+        alert("Product added to cart.");
+
+    });
+
+});
+
+// Buy Now Buttons
+const buyButtons = document.querySelectorAll(".product-card button:last-of-type");
+
+buyButtons.forEach(function(btn){
+
+    btn.addEventListener("click",function(){
+
+        alert("Redirecting to Checkout...");
+
+    });
+
+});
+
+// Shop Now Button
+const shopBtn=document.querySelector(".banner button");
+
+if(shopBtn){
+
+shopBtn.addEventListener("click",function(){
+
+window.location.href="products.html";
+
+});
+
+}
+
+// Wholesale Button
+const wholesaleBtn=document.querySelector(".wholesale button");
+
+if(wholesaleBtn){
+
+wholesaleBtn.addEventListener("click",function</script>
 
 </body>
 </html>
